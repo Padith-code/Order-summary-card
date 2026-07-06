@@ -1,0 +1,217 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Red Hat Display', sans-serif;
+  background-color: hsl(225, 100%, 94%);
+  background-image: url('./images/pattern-background-desktop.svg');
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.card {
+  max-width: 28.125rem;    
+  width: 100%;
+  background-color: #fff;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  box-shadow: 0 1.25rem 2.5rem -0.5rem hsla(245, 75%, 52%, 0.15);
+}
+.card__hero {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.card__content {
+  padding: 2.625rem 3rem 3rem;
+  text-align: center;
+}
+.card__title {
+  font-size: 1.75rem;
+  font-weight: 900;
+  color: hsl(223, 47%, 23%);
+  margin-bottom: 1rem;
+}
+
+.card__description {
+  font-size: 1rem;
+  font-weight: 500;
+  color: hsl(224, 23%, 55%);
+  line-height: 1.625;
+  margin-bottom: 1.25rem;
+}
+
+
+.card__plan {
+  display: flex;
+  align-items: center;
+  background-color: hsl(225, 100%, 98%);
+  border-radius: 0.75rem;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.card__plan-icon {
+  width: 3rem;
+  height: 3rem;
+  margin-right: 1.25rem;
+  flex-shrink: 0;
+}
+
+.card__plan-info {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  margin-right: auto;
+}
+
+.card__plan-name {
+  font-size: 1rem;
+  font-weight: 900;
+  color: hsl(223, 47%, 23%);
+}
+
+.card__plan-price {
+  font-size: 1rem;
+  font-weight: 500;
+  color: hsl(224, 23%, 55%);
+}
+
+.card__plan-change {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: hsl(245, 75%, 52%);
+  text-decoration: underline;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+.card__plan-change:hover {
+  color: hsla(245, 75%, 52%, 0.7);
+  text-decoration: none;
+}
+
+.card__plan-change:focus-visible {
+  outline: 2px solid hsl(245, 75%, 52%);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.card__payment {
+  display: block;
+  width: 100%;
+  padding: 0.9375rem;
+  background-color: hsl(245, 75%, 52%);
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 0.75rem;
+  box-shadow: 0 1rem 1.25rem hsla(245, 75%, 52%, 0.25);
+  transition: background-color 0.2s ease;
+  margin-bottom: 1rem;
+}
+
+.card__payment:hover {
+  background-color: hsla(245, 75%, 52%, 0.7);
+  cursor: pointer;
+}
+
+.card__payment:focus-visible {
+  outline: 2px solid hsl(223, 47%, 23%);
+  outline-offset: 2px;
+}
+
+.card__cancel {
+  display: inline-block;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: hsl(224, 23%, 55%);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.card__cancel:hover {
+  color: hsl(223, 47%, 23%);
+  cursor: pointer;
+}
+
+.card__cancel:focus-visible {
+  outline: 2px solid hsl(223, 47%, 23%);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+.attribution {
+    font-size: 0.6875rem;
+    text-align: center;
+    margin-top: 1rem;
+}
+.attribution a { 
+        color: hsl(228, 45%, 44%);
+        text-decoration: none;
+        color: rgb(91, 160, 91);
+}
+
+@media screen and (max-width: 475px) {
+  body {
+    background-image: url('./images/pattern-background-mobile.svg');
+    background-size: 100% auto;
+    padding: 1.5rem 1rem;
+  }
+
+  .card__content {
+    padding: 1.75rem 1.5rem 2rem;
+  }
+
+  .card__title {
+    font-size: 1.375rem;
+  }
+
+  .card__description {
+    font-size: 0.9375rem;
+    padding: 0 0.25rem;
+  }
+
+  .card__plan {
+    padding: 1rem;
+  }
+
+  .card__plan-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-right: 0.875rem;
+  }
+
+  .card__plan-name,
+  .card__plan-price {
+    font-size: 0.875rem;
+  }
+
+  .card__plan-change {
+    font-size: 0.8125rem;
+  }
+
+  .card__payment {
+    font-size: 0.875rem;
+    padding: 0.875rem;
+  }
+
+  .card__cancel {
+    font-size: 0.875rem;
+  }
+}
